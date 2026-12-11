@@ -119,8 +119,9 @@ dependencies = [
 
 [[package]]
 name = "img2asc"
-version = "0.5.0"
-source = "git+https://github.com/sunless2day/img2asc#f8872ceb8c004ab79f8a9ede848763a4fb0695a8"
+version = "0.5.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "085ef031bda7e43021794eb4ab5a6d237704b5268b2e54e1dbabae3ad19efeee"
 dependencies = [
  "image",
 ]

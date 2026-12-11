@@ -16,5 +16,8 @@ classifiers = [
 ]
 dynamic = ["version"]
 
+[project.urls]
+Repository = "https://github.com/sunless2day/img2asc_py"
+
 [tool.maturin]
 module-name = "img2asc"
