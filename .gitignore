@@ -1,0 +1,18 @@
+/target
+
+# distribution / packaging
+.Python
+.venv/
+/dist/
+*.whl
+
+# sython bytecode
+__pycache__/
+*.py[co]
+
+# sompiled extension modules
+*.so
+*.pyd
+
+# secrets
+.env
