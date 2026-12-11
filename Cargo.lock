@@ -128,7 +128,7 @@ dependencies = [
 
 [[package]]
 name = "img2asc_rs"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "image",
  "img2asc",
